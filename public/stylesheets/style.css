@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #000;
+  padding: 20px;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 24px;
+}
+
+h2 {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+ol {
+  margin-top: 5px;
+  padding-left: 20px;
+}
+
+.meal-label {
+  background-color: #f6e27a; 
+  font-weight: bold;
+  padding: 2px 4px;
+}
+
+.time-label {
+  background-color: #f28b82; 
+  font-weight: bold;
+  padding: 2px 4px;
+}
